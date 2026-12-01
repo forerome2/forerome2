@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 52" width="880" height="52" role="img" aria-label="links">
+<title>links</title>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:11px;fill:#e6e8ef}
+.b{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-weight:800;fill:#e6e8ef}
+.dim{fill-opacity:.5}.mid{fill-opacity:.72}.sig{fill:#8f9dff}
+.hair{stroke:rgba(230,232,239,.16);stroke-width:1}
+.ar{fill:none;stroke:#8f9dff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<text class="m" x="32" y="30">links</text><line class="hair" x1="32" x2="848" y1="44.5" y2="44.5"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 52" width="880" height="52" role="img" aria-label="repositories">
+<title>repositories</title>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:11px;fill:#e6e8ef}
+.b{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-weight:800;fill:#e6e8ef}
+.dim{fill-opacity:.5}.mid{fill-opacity:.72}.sig{fill:#8f9dff}
+.hair{stroke:rgba(230,232,239,.16);stroke-width:1}
+.ar{fill:none;stroke:#8f9dff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@keyframes nudge{0%,70%,100%{transform:none}80%{transform:translate(3px,-3px)}}.nudge{animation:nudge 3.4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<text class="b" x="32" y="34" font-size="20">repositories</text><text class="m dim" x="818" y="34" font-size="12" text-anchor="end">github.com/iamanno247?tab=repositories</text><g class="nudge"><path class="ar" d="M832,28L840,20M834.4,20H840V25.6"/></g><line class="hair" x1="32" x2="848" y1="51.5" y2="51.5"/>
+</svg>
