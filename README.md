@@ -1,104 +1,113 @@
-<!-- Animated header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%2C%20I'm%20iamanno247&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Builder%20%E2%80%A2%20Learner%20%E2%80%A2%20Code%20Explorer&descAlignY=58&descSize=18" alt="header" />
-
-<!-- Typing animation -->
 <div align="center">
-  <a href="https://github.com/iamanno247">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+%F0%9F%91%8B;I+turn+ideas+into+code+%E2%9A%A1;Always+learning%2C+always+building+%F0%9F%9A%80;Open+to+collaborate+%F0%9F%A4%9D" alt="Typing SVG" />
-  </a>
+
+<img src="./assets/banner.svg" alt="iamanno247 animated banner" width="100%" />
+
+<a href="https://github.com/iamanno247">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=800&color=7DF9FF&center=true&vCenter=true&width=700&height=45&lines=Turning+coffee+into+commits+%E2%98%95;Building+things+that+(mostly)+work+%F0%9F%9B%A0%EF%B8%8F;Learning+something+new+every+week+%F0%9F%8C%B1;Open+to+collabs+and+good+ideas+%F0%9F%A4%9D" alt="typing animation" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=iamanno247&label=Profile+views&color=7d5fff&style=for-the-badge" alt="views" />
+<img src="https://img.shields.io/github/followers/iamanno247?style=for-the-badge&logo=github&color=24243e&labelColor=0b0b2b" alt="followers" />
+<img src="https://img.shields.io/github/stars/iamanno247?style=for-the-badge&logo=github&color=24243e&labelColor=0b0b2b" alt="stars" />
+
 </div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=iamanno247&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/iamanno247?label=Followers&style=flat&logo=github" alt="followers" />
-</div>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
----
+## 🧑‍💻 About me
 
-## 👨‍💻 About Me
-
-```js
-const me = {
-  github: "iamanno247",
-  focus: ["Writing clean code", "Building side projects", "Learning in public"],
-  currentlyLearning: "Something new every week 🌱",
-  funFact: "I debug with print statements and I'm not sorry.",
-};
+```ts
+const iamanno247 = {
+  role: "Developer & lifelong learner",
+  building: ["side projects", "tools I wish existed"],
+  learning: "whatever the next project demands",
+  workflow: ["idea", "prototype", "break it", "fix it", "ship it"],
+  funFact: "My best debugging tool is still console.log()",
+  lookingFor: "Collabs, feedback and fun problems to solve",
+} as const;
 ```
 
-- 🔭 Working on cool projects (see below)
-- 🌱 Always picking up new tools and languages
-- 💬 Ask me about my projects
-- ⚡ Fun fact: replace this with yours!
+<img src="./assets/divider.svg" width="100%" alt="" />
 
----
-
-## 🛠️ Tech Stack
+## 🧰 Tech stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,git,github,linux,vscode&perline=11" alt="skills" />
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,git,github,linux,vscode,figma&perline=12&theme=dark" alt="tech stack" />
+</a>
+
 </div>
 
-> ✏️ Swap the icon list above to match what you actually use: https://skillicons.dev
+> Edit the icon list in the URL (`i=python,js,...`) so it matches your real stack. All names: [skillicons.dev](https://skillicons.dev).
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📊 GitHub Stats (auto-built from all your repos)
+## 📊 Stats from all my repos
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=iamanno247&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamanno247&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=iamanno247&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0b0b2b" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamanno247&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0b0b2b" alt="top languages" />
+
+<img src="https://streak-stats.demolab.com?user=iamanno247&theme=tokyonight&hide_border=true&background=0b0b2b" alt="streak" />
+
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 📈 Activity
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iamanno247&theme=tokyo-night&bg_color=0b0b2b&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="activity graph" />
+
+## 🐍 Contribution snake
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=iamanno247&theme=tokyonight&hide_border=true" alt="streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamanno247/iamanno247/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamanno247/iamanno247/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/iamanno247/iamanno247/output/github-snake.svg" />
+</picture>
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📈 Contribution Graph
+## 📌 Featured projects
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iamanno247&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+<!-- Replace REPO-NAME-x with your real repo names, add or remove cards as needed -->
+<div align="center">
 
----
+<a href="https://github.com/iamanno247/REPO-NAME-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iamanno247&repo=REPO-NAME-1&theme=tokyonight&hide_border=true&bg_color=0b0b2b" alt="project 1" /></a>
+<a href="https://github.com/iamanno247/REPO-NAME-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iamanno247&repo=REPO-NAME-2&theme=tokyonight&hide_border=true&bg_color=0b0b2b" alt="project 2" /></a>
+<a href="https://github.com/iamanno247/REPO-NAME-3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iamanno247&repo=REPO-NAME-3&theme=tokyonight&hide_border=true&bg_color=0b0b2b" alt="project 3" /></a>
+<a href="https://github.com/iamanno247/REPO-NAME-4"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iamanno247&repo=REPO-NAME-4&theme=tokyonight&hide_border=true&bg_color=0b0b2b" alt="project 4" /></a>
 
-## 🐍 Contribution Snake
+</div>
+
+<details>
+<summary><b>🏆 Trophy shelf</b> (click to open)</summary>
+<br/>
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=iamanno247&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=12" alt="trophies" />
+</div>
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 🤝 Let's connect
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/iamanno247/iamanno247/output/github-snake-dark.svg" alt="snake animation" />
+
+<a href="https://github.com/iamanno247"><img src="https://img.shields.io/badge/GitHub-iamanno247-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<!-- Add your own, for example:
+<a href="https://linkedin.com/in/YOUR-NAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+-->
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=9AA4FF&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by+%E2%9C%A8;Leave+a+%E2%AD%90+if+something+caught+your+eye" alt="footer" />
+
 </div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=iamanno247&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies" />
-</div>
-
----
-
-## 📌 Featured Projects
-
-<!-- Replace repo= values with your real repo names -->
-<div align="center">
-  <a href="https://github.com/iamanno247/REPO-NAME-1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iamanno247&repo=REPO-NAME-1&theme=tokyonight&hide_border=true" alt="project 1" />
-  </a>
-  <a href="https://github.com/iamanno247/REPO-NAME-2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iamanno247&repo=REPO-NAME-2&theme=tokyonight&hide_border=true" alt="project 2" />
-  </a>
-</div>
-
----
-
-## 🤝 Connect
-
-<div align="center">
-  <a href="https://github.com/iamanno247"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <!-- Add your own links, e.g.:
-  <a href="https://linkedin.com/in/YOU"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  -->
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer" />
