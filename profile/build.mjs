@@ -13,7 +13,7 @@ import { dirname, join } from 'node:path'
 
 // ─── things you edit ────────────────────────────────────────────────────────
 const CONFIG = {
-  user: 'iamanno247',
+  user: 'forerome2',
   display: 'Anno247', // trailing digits roll like an odometer
   branch: 'main',
   tagline: 'Building, breaking and learning in public.',
@@ -23,7 +23,7 @@ const CONFIG = {
   // Each link becomes its own clickable row. Add yours, for example:
   //   { label: 'email', href: 'mailto:you@example.com' },
   //   { label: 'linkedin', href: 'https://linkedin.com/in/your-name' },
-  links: [{ label: 'repositories', href: 'https://github.com/iamanno247?tab=repositories' }],
+  links: [{ label: 'repositories', href: 'https://github.com/forerome2?tab=repositories' }],
   pin: [], // repo names to always feature first, e.g. ['my-best-repo']
   maxWork: 4, // how many repos appear under "selected work"
   skipRepos: [], // repos to never feature (the profile repo is skipped automatically)
