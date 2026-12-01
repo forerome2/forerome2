@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="iamanno247 animated banner" width="100%" />
+<img src="./assets/banner.svg" alt="Anno247 animated banner" width="100%" />
 
 <a href="https://github.com/iamanno247">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=800&color=7DF9FF&center=true&vCenter=true&width=700&height=45&lines=Turning+coffee+into+commits+%E2%98%95;Building+things+that+(mostly)+work+%F0%9F%9B%A0%EF%B8%8F;Learning+something+new+every+week+%F0%9F%8C%B1;Open+to+collabs+and+good+ideas+%F0%9F%A4%9D" alt="typing animation" />
@@ -19,7 +19,7 @@
 ## 🧑‍💻 About me
 
 ```ts
-const iamanno247 = {
+const anno247 = {
   role: "Developer & lifelong learner",
   building: ["side projects", "tools I wish existed"],
   learning: "whatever the next project demands",
